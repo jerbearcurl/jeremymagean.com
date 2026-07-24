@@ -16,8 +16,8 @@
 // entry fall back to the plain gray placeholder.
 var CASE_PREVIEW_IMAGES = {
   'wowza-video': 'images/casestudies/wowza-video/hover-preview.png',
-  'nexthealth-technologies': 'images/casestudies/nexthealth-technologies/hover-preview.png',
-  'flytedesk': 'images/casestudies/flytedesk/hover-preview.png',
+  'nexthealth-technologies': 'images/casestudies/nexthealth-technologies/preview_shots.png',
+  'flytedesk': 'images/casestudies/flytedesk/preview_shots.png',
   'journeyid': 'images/casestudies/journeyid/hover-preview.png'
 };
 
