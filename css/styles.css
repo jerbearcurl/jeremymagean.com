@@ -41,6 +41,14 @@ html, body {
   padding-top: calc(12vh - 8px);
   max-width: 640px;
 }
+.hero-intro {
+  font-family: 'Libre Franklin', sans-serif;
+  font-weight: 400;
+  font-size: 19px;
+  line-height: 1.65;
+  color: #3a3a40;
+  max-width: 640px;
+}
 .cs-page p {
   font-family: var(--body);
 }
@@ -227,15 +235,6 @@ html, body {
   }
 }
 }
-.pre-footer {
-  grid-column: 1;
-  grid-row: 2;
-  align-self: start;
-  margin-top: 56px;
-}
-.pre-footer .status-block {
-  margin-bottom: 20px;
-}
 .eyebrow {
   font-family: var(--mono);
   font-size: 11px;
@@ -281,74 +280,6 @@ html, body {
   margin-bottom: 8px;
   line-height: 1.5;
   letter-spacing: -0.08em;
-}
-.status-block {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-.dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--blue);
-  animation: pulse 2.4s ease-in-out infinite;
-  flex-shrink: 0;
-}
-@keyframes pulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.5; transform: scale(0.75); }
-}
-.status-text {
-  font-size: 16px;
-  font-weight: 300;
-  color: var(--ink);
-  opacity: 0.7;
-  letter-spacing: 0.04em;
-}
-.email-form {
-  display: flex;
-  max-width: 440px;
-  border: 1px solid rgba(26,26,31,0.2);
-  background: white;
-}
-.email-form input {
-  flex: 1;
-  border: none;
-  background: transparent;
-  padding: 14px 18px;
-  font-family: var(--mono);
-  font-size: 13px;
-  font-weight: 300;
-  color: var(--ink);
-  outline: none;
-  min-width: 0;
-}
-.email-form input::placeholder { color: var(--muted); }
-.email-form button {
-  border: none;
-  border-left: 1px solid rgba(26,26,31,0.15);
-  background: linear-gradient(135deg, #241840 0%, var(--violet) 55%, var(--blue) 110%);
-  color: white;
-  padding: 14px 22px;
-  font-family: var(--mono);
-  font-size: 11px;
-  font-weight: 400;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  cursor: pointer;
-  transition: opacity 0.2s;
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-.email-form button:hover { background: linear-gradient(135deg, #4e2e75, #1f4e99, #07704a); color: white; }
-.confirm-msg {
-  display: none;
-  font-size: 13px;
-  font-weight: 300;
-  color: var(--teal);
-  margin-top: 12px;
-  font-family: var(--mono);
 }
 .footer {
   display: flex;
@@ -705,7 +636,6 @@ a.footer-left:hover svg line { stroke: var(--ink); }
 .page > * { position: relative; z-index: 1; }
 @media (max-width: 1024px) {
   .name { font-size: clamp(36px, 10vw, 56px); }
-  .pre-footer { grid-column: 1; grid-row: 3; margin-top: 4px; margin-bottom: 56px; }
   .footer {
     grid-column: 1;
     grid-row: 4;
