@@ -44,10 +44,10 @@ html, body {
 .hero-intro {
   font-family: 'Libre Franklin', sans-serif;
   font-weight: 400;
-  font-size: 19px;
+  font-size: 28px;
   line-height: 1.65;
   color: #3a3a40;
-  max-width: 640px;
+  max-width: 600px;
 }
 .cs-page p {
   font-family: var(--body);
